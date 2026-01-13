@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Team Performance Hub</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin:0; line-height:1.6; }
+    header, main, footer { padding: 24px; }
+    header { border-bottom: 1px solid #e6e6e6; }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    nav a { margin-right: 14px; text-decoration:none; border-bottom:1px solid transparent; }
+    nav a:hover { border-bottom-color:#111; }
+    .card { border:1px solid #e6e6e6; border-radius:14px; padding:16px; margin:16px 0; }
+    .muted { color:#555; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Team Performance Hub</h1>
+      <p class="muted">Practical info for athletes and coaches.</p>
+      <nav>
+        <a href="./">Home</a>
+        <a href="sleep.html">Sleep</a>
+        <a href="nutrition.html">Nutrition</a>
+        <a href="training.html">Training</a>
+        <a href="recovery.html">Recovery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="card">
+        <h2>Start here</h2>
+        <ul>
+          <li><a href="sleep.html">Sleep</a> — routines, travel, naps</li>
+          <li><a href="nutrition.html">Nutrition</a> — fueling basics</li>
+          <li><a href="training.html">Training</a> — planning & monitoring</li>
+          <li><a href="recovery.html">Recovery</a> — soreness, rest, stress</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Latest updates</h2>
+        <p class="muted">Add announcements here (e.g., “New travel sleep checklist uploaded”).</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap muted">
+      <small>© <span id="y"></span> Team Performance</small>
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
